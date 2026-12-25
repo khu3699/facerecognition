@@ -83,6 +83,9 @@ def scan_face():
     access_label.config(text=f"Recognized: {recognized}", fg="green" if recognized == "Yes" else "red")
     person_name_label.config(text=f"Name: {recognized_name}", fg="cyan" if recognized == "Yes" else "yellow")
     
+    # Resize camera frame to fit the canvas
+    frame = cv2.resize(frame, (640, 360))
+
     frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
     img = Image.fromarray(frame)
     imgtk = ImageTk.PhotoImage(image=img)
@@ -94,8 +97,9 @@ def scan_face():
 
 def select_camera(event):
     global selected_camera
-    selected_camera = int(camera_selection.get())
-
+    selected_camera = int(camera_selection.get().split()[0])
+    
+    
 app = tk.Tk()
 app.title("Face Detection using OpenCV")
 app.geometry("900x600")
@@ -136,7 +140,7 @@ close_camera_button.grid(row=0, column=1, padx=5)
 scan_button = Button(button_frame, text="Scan Again", font=("Arial", 12), bg="#0099ff", fg="white", width=15, command=scan_face)
 scan_button.grid(row=0, column=2, padx=5)
 
-footer_label = Label(app, text="Made with ❤️ by Nishant Ranjan & Nidhi Nayana", font=("Arial", 12), fg="orange", bg="#121212")
+footer_label = Label(app, text="Made with ❤️ by Khushi", font=("Arial", 12), fg="orange", bg="#121212")
 footer_label.pack(side=tk.BOTTOM, pady=10)
 
 app.mainloop()
