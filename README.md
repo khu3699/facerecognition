@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FaceRecognition
 
 ## Description
@@ -54,3 +55,6 @@ This project is open-source and available under the MIT License.
 
 ## Credits
 Developed by **Nishant Ranjan & Nidhi Nayana**.
+=======
+# facerecognition
+>>>>>>> 5a170e40710d26e9bd4745c76b6dd54dea2a9275
