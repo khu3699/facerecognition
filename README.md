@@ -1,60 +1,79 @@
-<<<<<<< HEAD
-# FaceRecognition
+# Face Recognition System
 
 ## Description
-FaceRecognition is a face detection and recognition system implemented using Python, OpenCV, and face_recognition library. This project is designed as a face recognition-based door lock system with a GUI built using Tkinter.
+Face Recognition is a face detection and recognition system developed using Python, OpenCV, the face_recognition library, and Tkinter.
+
+The project implements a GUI-based facial recognition system that identifies registered individuals using facial encodings.
 
 ## Features
 - Recognizes faces stored in the `images/` directory.
-- Opens and closes the camera for face scanning.
-- Displays detected faces with labels.
-- UI built with Tkinter for ease of use.
+- Real-time face detection using a camera.
+- Identifies registered individuals by matching facial encodings.
+- Displays recognized names on the camera feed.
+- GUI built using Tkinter.
 - Supports multiple camera selections.
+- Open and close camera functionality.
+
+## Technologies Used
+- Python
+- OpenCV
+- face_recognition
+- NumPy
+- Tkinter
+- Pillow
 
 ## Installation
 
 ### Prerequisites
-Ensure you have Python installed on your system.
+- Python 3.x
+- Webcam
+- Required Python libraries
 
-### Install Required Packages
-Run the following command to install the necessary dependencies:
+### Install Dependencies
+
 ```bash
-pip install face-recognition opencv-python numpy pillow tkinter
+pip install -r requirements.txt
 ```
 
 ## Usage
 
 1. Clone the repository:
+
 ```bash
-git clone https://github.com/nishant-codess/FaceRecognition.git
-cd FaceRecognition
+git clone https://github.com/khu3699/facerecognition.git
+cd facerecognition
 ```
 
-2. Create an `images/` directory and add PNG images of faces you want to recognize.
+2. Add PNG images of individuals you want to recognize inside the `images/` directory.
 
-3. Run the script:
+3. Run the application:
+
 ```bash
 python main.py
 ```
 
-4. Use the GUI to open the camera and start recognizing faces.
+4. Select your camera and click **Open Camera** to begin face recognition.
 
-## File Structure
+## Project Structure
+
+```text
+facerecognition/
+│
+├── images/
+│   └── known_faces.png
+│
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
-FaceRecognition/
-│-- images/                 # Folder to store known faces
-│-- main.py # Main script
-│-- README.md               # Project documentation
-```
 
-## Contributing
-Feel free to fork this repository and improve upon it. Contributions are welcome!
-
-## License
-This project is open-source and available under the MIT License.
+## Future Improvements
+- Improve recognition accuracy.
+- Add a database for registered users.
+- Integrate face recognition with an actual door-lock mechanism.
+- Improve camera compatibility.
 
 ## Credits
-Developed by **Nishant Ranjan & Nidhi Nayana**.
-=======
-# facerecognition
->>>>>>> 5a170e40710d26e9bd4745c76b6dd54dea2a9275
+Developed by Khushi.
+
